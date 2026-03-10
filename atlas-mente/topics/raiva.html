@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raiva - Atlas da Mente Humana</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">Atlas da Mente</span>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-box">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                    <input type="text" id="searchInput" placeholder="Buscar tópicos..." autocomplete="off">
+                    <div class="search-results" id="searchResults"></div>
+                </div>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="../pages/emocoes.html" class="active">Emoções</a></li>
+                <li><a href="../pages/personalidade.html">Personalidade</a></li>
+                <li><a href="../pages/cognicao.html">Cognição</a></li>
+                <li><a href="../pages/trauma.html">Trauma</a></li>
+                <li><a href="../pages/relacoes.html">Relações</a></li>
+                <li><a href="../pages/decisoes.html">Decisões</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-container">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="../index.html" class="breadcrumb-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
+                    <span>Início</span>
+                </a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="../pages/emocoes.html" class="breadcrumb-item">Emoções</a>
+                <span class="breadcrumb-separator">›</span>
+                <span class="breadcrumb-item current">Raiva</span>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="header-bg">
+            <div class="header-pattern"></div>
+            <div class="header-glow"></div>
+        </div>
+        <div class="container">
+            <a href="../pages/emocoes.html" class="back-button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+                <span>Voltar para Emoções</span>
+            </a>
+            <div class="page-header-content">
+                <div class="page-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M16 16s-1.5-2-4-2-4 2-4 2"/>
+                        <line x1="9" y1="9" x2="9.01" y2="9"/>
+                        <line x1="15" y1="9" x2="15.01" y2="9"/>
+                    </svg>
+                </div>
+                <h1 class="page-title">Raiva</h1>
+                <p class="page-desc">A emoção intensa desencadeada por frustração, injustiça ou percepção de ameaça. Entenda como canalizá-la de forma saudável.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <section class="topic-content">
+        <div class="container">
+            <div class="content-block">
+                <h2>O Que É a Raiva?</h2>
+                <p>A raiva é uma emoção intensa que surge em resposta a frustração, injustiça, humilhação ou percepção de ameaça. É uma das emoções mais poderosas que sentimos e pode ser construtiva ou destrutiva, dependendo de como a expressamos.</p>
+                <p>Fisicamente, a raiva aumenta a frequência cardíaca, a pressão arterial e os níveis de adrenalina. Ela nos prepara para a ação, seja para enfrentar um problema ou para nos defendemos.</p>
+            </div>
+
+            <div class="content-block">
+                <h2>Causas da Raiva</h2>
+                <p>A raiva pode ser desencadeada por diversos fatores:</p>
+                <ul class="content-list">
+                    <li><strong>Injustiça:</strong> Sentimento de ter sido tratado de forma injusta</li>
+                    <li><strong>Frustração:</strong> Quando nossos desejos ou necessidades são bloqueados</li>
+                    <li><strong>Ameaça:</strong> Percepção de perigo ou ataque à nossa segurança</li>
+                    <li><strong>Humilhação:</strong> Sentimento de vergonha ou exposição</li>
+                    <li><strong>Stress acumulado:</strong> Tensão emocional que se acumula ao longo do tempo</li>
+                </ul>
+            </div>
+
+            <div class="content-block">
+                <h2>Expressando a Raiva de Forma Saudável</h2>
+                <p>A raiva não é uma emoção ruim em si mesma - o problema está em como a expressamos. Aqui estão algumas estratégias:</p>
+                <ul class="content-list">
+                    <li><strong>Reconheça a emoção:</strong> Aceitar que você está com raiva é o primeiro passo</li>
+                    <li><strong>Respire profundamente:</strong> Dê tempo para acalmar antes de reagir</li>
+                    <li><strong>Identifique a causa:</strong> Entenda o que desencadeou a raiva</li>
+                    <li><strong>Comunique-se assertivamente:</strong> Expresse seus sentimentos sem agressividade</li>
+                    <li><strong>Pratique atividade física:</strong> Canalize a energia em exercício</li>
+                </ul>
+            </div>
+
+            <div class="content-block">
+                <h2>Quando a Raiva Se Torna um Problema</h2>
+                <p>A raiva crônica ou explosiva pode indicar necessidade de ajuda profissional. Sinais de alerta incluem:</p>
+                <ul class="content-list">
+                    <li>Dificuldade em controlar a raiva</li>
+                    <li>Expressão violenta de raiva</li>
+                    <li>Raiva que dura dias ou semanas</li>
+                    <li>Problemas nos relacionamentos devido à raiva</li>
+                    <li>Pensamentos agressivos persistentes</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Topics -->
+    <section class="related-section">
+        <div class="container">
+            <div class="related-content">
+                <h3>Tópicos Relacionados</h3>
+                <div class="related-cards">
+                    <a href="ansiedade.html" class="related-card">
+                        <div class="related-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                            </svg>
+                        </div>
+                        <div class="related-info">
+                            <h4>Ansiedade</h4>
+                            <p>Estado de preocupação e tensão emocional</p>
+                        </div>
+                    </a>
+                    <a href="culpa.html" class="related-card">
+                        <div class="related-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M16 16s-1.5-2-4-2-4 2-4 2"/>
+                                <line x1="9" y1="9" x2="9.01" y2="9"/>
+                                <line x1="15" y1="9" x2="15.01" y2="9"/>
+                            </svg>
+                        </div>
+                        <div class="related-info">
+                            <h4>Culpa</h4>
+                            <p>Sentimento de responsabilidade por ações erradas</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo">
+                        <span class="logo-icon">◈</span>
+                        <span class="logo-text">Atlas da Mente</span>
+                    </a>
+                    <p>Uma jornada pelo universo da mente humana, explorando emoções, comportamentos e a complexidade que nos define.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Áreas</h4>
+                        <ul>
+                            <li><a href="../pages/emocoes.html">Emoções</a></li>
+                            <li><a href="../pages/personalidade.html">Personalidade</a></li>
+                            <li><a href="../pages/cognicao.html">Cognição</a></li>
+                            <li><a href="../pages/trauma.html">Trauma</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Atlas da Mente Humana. Projeto educacional.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script src="../script.js"></script>
+</body>
+</html>

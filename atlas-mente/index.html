@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas da Mente Humana</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">Atlas da Mente</span>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-box">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                    <input type="text" id="searchInput" placeholder="Buscar tópicos..." autocomplete="off">
+                    <div class="search-results" id="searchResults"></div>
+                </div>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Início</a></li>
+                <li><a href="pages/emocoes.html">Emoções</a></li>
+                <li><a href="pages/personalidade.html">Personalidade</a></li>
+                <li><a href="pages/cognicao.html">Cognição</a></li>
+                <li><a href="pages/trauma.html">Trauma</a></li>
+                <li><a href="pages/relacoes.html">Relações</a></li>
+                <li><a href="pages/decisoes.html">Decisões</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-particles"></div>
+            <div class="hero-grid"></div>
+            <div class="hero-glow"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Atlas da</span>
+                <span class="title-line accent">Mente Humana</span>
+            </h1>
+            <p class="hero-subtitle">Um atlas interativo sobre psicologia, comportamento humano e funcionamento da mente. Explore emoções, personalidade, trauma, relações e tomada de decisão em uma jornada pelo universo da consciência.</p>
+            <div class="hero-buttons">
+                <a href="#areas" class="btn btn-primary">
+                    <span>Explorar o Atlas</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#mapa" class="btn btn-secondary">Ver áreas principais</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll para explorar</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- Áreas Principais -->
+    <section class="areas-section" id="areas">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Áreas do Conhecimento</span>
+                <h2 class="section-title">Territórios da Mente</h2>
+                <p class="section-desc">Navegue pelas principais áreas da psicologia e descubra os mecanismos que definem a experiência humana.</p>
+            </div>
+
+            <div class="areas-grid">
+                <a href="pages/emocoes.html" class="area-card">
+                    <div class="area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                            <line x1="9" y1="9" x2="9.01" y2="9"/>
+                            <line x1="15" y1="9" x2="15.01" y2="9"/>
+                        </svg>
+                    </div>
+                    <h3>Emoções</h3>
+                    <p>Explore o universo dos sentimentos humanos, desde a alegria até a ansiedade, e compreenda como as emoções moldam nossa experiência.</p>
+                    <span class="area-link">Explorar →</span>
+                </a>
+
+                <a href="pages/personalidade.html" class="area-card">
+                    <div class="area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <h3>Personalidade</h3>
+                    <p>Descubra os traços que definem quem somos, desde o Big Five até dinâmicas complexas como narcisismo e empatia.</p>
+                    <span class="area-link">Explorar →</span>
+                </a>
+
+                <a href="pages/cognicao.html" class="area-card">
+                    <div class="area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2a10 10 0 1 0 10 10H12V2z"/>
+                            <path d="M12 2a10 10 0 0 1 10 10"/>
+                            <circle cx="12" cy="12" r="3"/>
+                        </svg>
+                    </div>
+                    <h3>Cognição</h3>
+                    <p>Entenda como processamos informações, formamos memórias, e os vieses que influenciam nosso pensamento.</p>
+                    <span class="area-link">Explorar →</span>
+                </a>
+
+                <a href="pages/trauma.html" class="area-card">
+                    <div class="area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Trauma</h3>
+                    <p>Compreenda as feridas psicológicas, seus efeitos e os caminhos para cura e resiliência.</p>
+                    <span class="area-link">Explorar →</span>
+                </a>
+
+                <a href="pages/relacoes.html" class="area-card">
+                    <div class="area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3>Relações Humanas</h3>
+                    <p>Explore os vínculos que formamos, desde apego até manipulação, e a dinâmica que rege nossas conexões.</p>
+                    <span class="area-link">Explorar →</span>
+                </a>
+
+                <a href="pages/decisoes.html" class="area-card">
+                    <div class="area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="9 11 12 14 22 4"/>
+                            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                        </svg>
+                    </div>
+                    <h3>Tomada de Decisão</h3>
+                    <p>Descubra como escolhemos, os vieses que nos enganam e os mecanismos por trás de nossas escolhas.</p>
+                    <span class="area-link">Explorar →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa da Mente -->
+    <section class="mapa-section" id="mapa">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Navegação Mental</span>
+                <h2 class="section-title">Mapa da Mente</h2>
+                <p class="section-desc">Uma representação visual interativa das conexões entre os territórios da mente humana.</p>
+            </div>
+
+            <div class="mapa-container">
+                <svg class="mapa-svg" viewBox="0 0 800 500">
+                    <!-- Linhas de conexão -->
+                    <g class="mapa-lines">
+                        <line x1="400" y1="80" x2="200" y2="180" class="mapa-line"/>
+                        <line x1="400" y1="80" x2="600" y2="180" class="mapa-line"/>
+                        <line x1="400" y1="80" x2="150" y2="350" class="mapa-line"/>
+                        <line x1="400" y1="80" x2="650" y2="350" class="mapa-line"/>
+                        <line x1="200" y1="180" x2="150" y2="350" class="mapa-line"/>
+                        <line x1="600" y1="180" x2="650" y2="350" class="mapa-line"/>
+                        <line x1="200" y1="180" x2="400" y2="420" class="mapa-line"/>
+                        <line x1="600" y1="180" x2="400" y2="420" class="mapa-line"/>
+                        <line x1="150" y1="350" x2="400" y2="420" class="mapa-line"/>
+                        <line x1="650" y1="350" x2="400" y2="420" class="mapa-line"/>
+                    </g>
+
+                    <!-- Nó central - Mente -->
+                    <a href="index.html" class="mapa-node central">
+                        <circle cx="400" cy="80" r="45" class="node-circle"/>
+                        <text x="400" y="85" class="node-text">MENTE</text>
+                    </a>
+
+                    <!-- Nós das áreas -->
+                    <a href="pages/emocoes.html" class="mapa-node">
+                        <circle cx="200" cy="180" r="35" class="node-circle"/>
+                        <text x="200" y="185" class="node-text">Emoções</text>
+                    </a>
+
+                    <a href="pages/cognicao.html" class="mapa-node">
+                        <circle cx="600" cy="180" r="35" class="node-circle"/>
+                        <text x="600" y="185" class="node-text">Cognição</text>
+                    </a>
+
+                    <a href="pages/trauma.html" class="mapa-node">
+                        <circle cx="150" cy="350" r="35" class="node-circle"/>
+                        <text x="150" y="355" class="node-text">Trauma</text>
+                    </a>
+
+                    <a href="pages/relacoes.html" class="mapa-node">
+                        <circle cx="650" cy="350" r="35" class="node-circle"/>
+                        <text x="650" y="355" class="node-text">Relações</text>
+                    </a>
+
+                    <a href="pages/personalidade.html" class="mapa-node">
+                        <circle cx="280" cy="420" r="35" class="node-circle"/>
+                        <text x="280" y="425" class="node-text">Personalidade</text>
+                    </a>
+
+                    <a href="pages/decisoes.html" class="mapa-node">
+                        <circle cx="520" cy="420" r="35" class="node-circle"/>
+                        <text x="520" y="425" class="node-text">Decisões</text>
+                    </a>
+                </svg>
+
+                <div class="mapa-legend">
+                    <div class="legend-item">
+                        <span class="legend-dot"></span>
+                        <span>Clique nos nós para navegar</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-line"></span>
+                        <span>Conexões entre conceitos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Funciona -->
+    <section class="how-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Experiência</span>
+                <h2 class="section-title">Como Funciona</h2>
+            </div>
+
+            <div class="how-grid">
+                <div class="how-card">
+                    <div class="how-number">01</div>
+                    <h3>Explore Áreas</h3>
+                    <p>Navegue por territórios da mente como emoções, personalidade, trauma e muito mais.</p>
+                </div>
+                <div class="how-card">
+                    <div class="how-number">02</div>
+                    <h3>Acesse Tópicos</h3>
+                    <p>Cada área contém tópicos específicos com explicações profundas e acessíveis.</p>
+                </div>
+                <div class="how-card">
+                    <div class="how-number">03</div>
+                    <h3>Descubra Conexões</h3>
+                    <p>Explore como os conceitos se relacionam entre si em um sistema integrado.</p>
+                </div>
+                <div class="how-card">
+                    <div class="how-number">04</div>
+                    <h3>Aprenda Organizado</h3>
+                    <p>Conteúdo estruturado para facilitar a compreensão e retenção do conhecimento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tópicos em Destaque -->
+    <section class="featured-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Em Destaque</span>
+                <h2 class="section-title">Tópicos Populares</h2>
+                <p class="section-desc">Explore os conceitos mais procurados e fundamentais da psicologia.</p>
+            </div>
+
+            <div class="featured-grid">
+                <a href="topics/ansiedade.html" class="featured-card">
+                    <div class="featured-tag">Emoções</div>
+                    <h3>Ansiedade</h3>
+                    <p>Compreenda o mecanismo por trás desse sentimento universal e suas manifestações.</p>
+                    <span class="featured-link">Ler mais →</span>
+                </a>
+
+                <a href="topics/trauma-infantil.html" class="featured-card">
+                    <div class="featured-tag">Trauma</div>
+                    <h3>Trauma Infantil</h3>
+                    <p>Entenda como experiências na infância moldam o desenvolvimento emocional.</p>
+                    <span class="featured-link">Ler mais →</span>
+                </a>
+
+                <a href="topics/apego.html" class="featured-card">
+                    <div class="featured-tag">Relações</div>
+                    <h3>Teoria do Apego</h3>
+                    <p>Descubra como os vínculos primários influenciam nossos relacionamentos adultos.</p>
+                    <span class="featured-link">Ler mais →</span>
+                </a>
+
+                <a href="topics/vieses-cognitivos.html" class="featured-card">
+                    <div class="featured-tag">Cognição</div>
+                    <h3>Vieses Cognitivos</h3>
+                    <p>Explore os padrões de pensamento que distorcem nossa percepção da realidade.</p>
+                    <span class="featured-link">Ler mais →</span>
+                </a>
+
+                <a href="topics/bigfive.html" class="featured-card">
+                    <div class="featured-tag">Personalidade</div>
+                    <h3>Big Five</h3>
+                    <p>O modelo dos cinco fatores que define a estrutura da personalidade humana.</p>
+                    <span class="featured-link">Ler mais →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">◈</span>
+                        <span class="logo-text">Atlas da Mente</span>
+                    </a>
+                    <p>Uma jornada pelo universo da mente humana, explorando emoções, comportamentos e a complexidade que nos define.</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Áreas</h4>
+                        <ul>
+                            <li><a href="pages/emocoes.html">Emoções</a></li>
+                            <li><a href="pages/personalidade.html">Personalidade</a></li>
+                            <li><a href="pages/cognicao.html">Cognição</a></li>
+                            <li><a href="pages/trauma.html">Trauma</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Explorar</h4>
+                        <ul>
+                            <li><a href="pages/relacoes.html">Relações Humanas</a></li>
+                            <li><a href="pages/decisoes.html">Tomada de Decisão</a></li>
+                            <li><a href="#mapa">Mapa Mental</a></li>
+                            <li><a href="#areas">Todas as Áreas</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2024 Atlas da Mente Humana. Projeto educacional.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button class="back-to-top" id="backToTop">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

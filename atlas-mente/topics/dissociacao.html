@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dissociação - Atlas da Mente Humana</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">Atlas da Mente</span>
+            </a>
+            
+            <div class="search-container">
+                <div class="search-box">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                    <input type="text" id="searchInput" placeholder="Buscar tópicos..." autocomplete="off">
+                    <div class="search-results" id="searchResults"></div>
+                </div>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="../pages/emocoes.html">Emoções</a></li>
+                <li><a href="../pages/personalidade.html">Personalidade</a></li>
+                <li><a href="../pages/cognicao.html">Cognição</a></li>
+                <li><a href="../pages/trauma.html" class="active">Trauma</a></li>
+                <li><a href="../pages/relacoes.html">Relações</a></li>
+                <li><a href="../pages/decisoes.html">Decisões</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-container">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="../index.html" class="breadcrumb-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
+                    <span>Início</span>
+                </a>
+                <span class="breadcrumb-separator">›</span>
+                <a href="../pages/trauma.html" class="breadcrumb-item">Trauma</a>
+                <span class="breadcrumb-separator">›</span>
+                <span class="breadcrumb-item current">Dissociação</span>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="header-bg">
+            <div class="header-pattern"></div>
+            <div class="header-glow"></div>
+        </div>
+        <div class="container">
+            <a href="../pages/trauma.html" class="back-button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+                <span>Voltar para Trauma</span>
+            </a>
+            <div class="page-header-content">
+                <div class="page-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                </div>
+                <h1 class="page-title">Dissociação</h1>
+                <p class="page-desc">Mecanismo de defesa que envolve a desconexão entre pensamentos, sentimentos e o ambiente ao redor.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <section class="topic-content">
+        <div class="container">
+            <div class="content-block">
+                <h2>O Que É Dissociação?</h2>
+                <p>A dissociação é um mecanismo de defesa psicológico que envolve uma desconexão entre pensamentos, sentimentos, identidade ou senso de realidade. É uma resposta comum a experiências traumáticas extremas.</p>
+                <p>Em níveis moderados, a dissociação pode ser uma estratégia de sobrevivência útil. No entanto, quando frequente ou intensa, pode indicar transtornos dissociativos que requerem tratamento.</p>
+            </div>
+
+            <div class="content-block">
+                <h2>Tipos de Dissociação</h2>
+                <p>A dissociação pode se manifestar de várias formas:</p>
+                <ul class="content-list">
+                    <li><strong>Despersonalização:</strong> Sentir-se separado do próprio corpo ou pensamentos</li>
+                    <li><strong>Derealização:</strong> Sentir que o mundo ao redor não é real</li>
+                    <li><strong>Amnésia dissociativa:</strong> Incapacidade de lembrar informações importantes</li>
+                    <li><strong>Transtorno de identidade dissociativo:</strong> Múltiplas identidades distintas</li>
+                </ul>
+            </div>
+
+            <div class="content-block">
+                <h2>Por Que Ocorre a Dissociação?</h2>
+                <p>A dissociação geralmente ocorre como resposta a:</p>
+                <ul class="content-list">
+                    <li>Experiências traumáticas extremas</li>
+                    <li>Abuso físico, sexual ou emocional</li>
+                    <li>Negligência na infância</li>
+                    <li>Acidentes graves ou desastres naturais</li>
+                    <li>Situações de guerra ou violência</li>
+                </ul>
+            </div>
+
+            <div class="content-block">
+                <h2>Tratamento</h2>
+                <p>A dissociação patológica pode ser tratada com:</p>
+                <ul class="content-list">
+                    <li><strong>Psicoterapia:</strong> Terapia focada no trauma</li>
+                    <li><strong>EMDR:</strong> Dessensibilização e reprocessamento pelo movimento ocular</li>
+                    <li><strong>Medicamentos:</strong> Em alguns casos, para sintomas associados</li>
+                    <li><strong>Grounding:</strong> Técnicas para permanecer presente no momento</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Topics -->
+    <section class="related-section">
+        <div class="container">
+            <div class="related-content">
+                <h3>Tópicos Relacionados</h3>
+                <div class="related-cards">
+                    <a href="trauma-infantil.html" class="related-card">
+                        <div class="related-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <div class="related-info">
+                            <h4>Trauma Infantil</h4>
+                            <p>Experiências traumáticas na infância</p>
+                        </div>
+                    </a>
+                    <a href="../pages/emocoes.html" class="related-card">
+                        <div class="related-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                            </svg>
+                        </div>
+                        <div class="related-info">
+                            <h4>Emoções</h4>
+                            <p>Como as emoções se relacionam com o trauma</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo">
+                        <span class="logo-icon">◈</span>
+                        <span class="logo-text">Atlas da Mente</span>
+                    </a>
+                    <p>Uma jornada pelo universo da mente humana, explorando emoções, comportamentos e a complexidade que nos define.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Áreas</h4>
+                        <ul>
+                            <li><a href="../pages/emocoes.html">Emoções</a></li>
+                            <li><a href="../pages/personalidade.html">Personalidade</a></li>
+                            <li><a href="../pages/cognicao.html">Cognição</a></li>
+                            <li><a href="../pages/trauma.html">Trauma</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Atlas da Mente Humana. Projeto educacional.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script src="../script.js"></script>
+</body>
+</html>
